@@ -65,6 +65,9 @@ mark{background:linear-gradient(transparent 88%,var(--mark) 88%);color:var(--acc
 .frame img{width:100%;height:100%;object-fit:cover;display:block}
 .frame .ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;color:var(--muted);font:500 .95rem var(--sans)}
 .photo figcaption{margin-top:1rem;font-size:1rem;color:var(--muted)}
+.award-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.award-grid .item{margin:0}
+.sub{font:700 1.1rem var(--sans);color:var(--muted);margin:2rem 0 1rem}
 @media (max-width:800px){
   .wrap{grid-template-columns:1fr;gap:2rem;padding-top:1.5rem}
   aside{position:static}
@@ -87,8 +90,12 @@ mark{background:linear-gradient(transparent 88%,var(--mark) 88%);color:var(--acc
     <nav aria-label="Sections">
       <a href="#about">About</a>
       <a href="#rd">R&amp;D</a>
-      <a href="#blog">Blog</a>
+      <a href="#research">Research</a>
       <a href="#resume">Resume</a>
+      <a href="#awards">Awards</a>
+      <a href="#volunteer">Volunteer</a>
+      <a href="#transcripts">Transcripts</a>
+      <a href="#blog">Blog</a>
     </nav>
     <ul class="links">
       <li><span class="k">GitHub</span><a href="https://github.com/CloudM14/" rel="noopener">CloudM14</a></li>
@@ -130,39 +137,39 @@ mark{background:linear-gradient(transparent 88%,var(--mark) 88%);color:var(--acc
         <span class="meta">2025 · Project lead, team SolarFold</span>
         <p>A student-led NASA MINDS project at Bunker Hill Community College. Inspired by the folding sunshield of the James Webb Space Telescope, the team designed a compact origami solar panel for spacecraft and lunar habitats, aiming for low weight, structural reliability and maximum deployed surface area.</p>
         <div class="tags"><span>NASA MINDS</span><span>Origami engineering</span><span>Solar power</span><span>Space systems</span></div>
-        <div class="docs"><a href="https://cloudm14.github.io/research/paper.nasaminds/nasaminds.paper.pdf" rel="noopener">Technical paper</a><a href="https://cloudm14.github.io/research/paper.nasaminds/poster.paper.pdf" rel="noopener">Poster</a></div>
+        <div class="docs"><a href="papers/nasaminds-dosa-paper.pdf" rel="noopener">Technical paper</a><a href="papers/nasaminds-dosa-poster.pdf" rel="noopener">Poster</a></div>
       </article>
     </section>
 
-    <section id="rd">
+    <section id="research">
       <h2>Research</h2>
       <article class="item">
-        <h3>Artificial Intelligence in Space Exploration</h3>
-        <span class="meta">AI Honors Seminar</span>
-        <p>A paper on how AI is changing space exploration, from autonomous navigation on deep space probes to real-time anomaly detection aboard crewed missions.</p>
+        <h3>The Role of Artificial Intelligence in Advancing Space Exploration</h3>
+        <span class="meta">HON-200 Honors Seminar · Sep 2023</span>
+        <p>A paper on how AI is changing space exploration, covering autonomous spacecraft, machine learning for mission data, natural language processing, habitats and the ethical challenges.</p>
         <div class="tags"><span>Artificial intelligence</span><span>Space exploration</span><span>Paper</span></div>
-        <div class="docs"><a href="https://cloudm14.github.io/research/paper.ai/ai.space.paper.pdf" rel="noopener">Read the paper</a></div>
+        <div class="docs"><a href="papers/ai-space-exploration.pdf" rel="noopener">Read the paper</a></div>
       </article>
       <article class="item">
-        <h3>Artificial Intelligence and Computer Vision</h3>
-        <span class="meta">Java Honors</span>
-        <p>A study of how machines are trained to interpret visual information, covering facial recognition, object detection and real-time video analysis.</p>
-        <div class="tags"><span>Computer vision</span><span>Artificial intelligence</span><span>Java</span><span>Paper</span></div>
-        <div class="docs"><a href="https://cloudm14.github.io/research/paper.compvision/CompVision.paper.pdf" rel="noopener">Read the paper</a></div>
+        <h3>Enhancing Image Recognition through Deep Learning Neural Networks</h3>
+        <span class="meta">Java Honors · Oct 2024</span>
+        <p>How deep learning improved image recognition, from AlexNet to ResNet and EfficientNet, with a look at transfer learning and the open challenges of interpretability and adversarial attacks.</p>
+        <div class="tags"><span>Deep learning</span><span>Computer vision</span><span>Paper</span></div>
+        <div class="docs"><a href="papers/computer-vision.pdf" rel="noopener">Read the paper</a></div>
       </article>
       <article class="item">
-        <h3>Macroeconomic Breakdown of 2000–2010</h3>
-        <span class="meta">Macroeconomics Honors</span>
-        <p>An analysis of a decade of technological disruption and financial turbulence in the United States, including the dot-com crash, the housing boom and collapse, and the 2008 financial crisis.</p>
-        <div class="tags"><span>Economics</span><span>Paper</span></div>
-        <div class="docs"><a href="https://cloudm14.github.io/research/paper.decade/2000%27s-10%27s.paper.pdf" rel="noopener">Read the paper</a></div>
+        <h3>Macroeconomic Analysis of the U.S. Economy, 2000–2010</h3>
+        <span class="meta">Macroeconomics Honors · Fall 2024</span>
+        <p>A study of the dot-com crash, 9/11 and the 2008 financial crisis, covering GDP, unemployment, inflation, interest rates, fiscal and monetary policy, and trade.</p>
+        <div class="tags"><span>Economics</span><span>Fiscal and monetary policy</span><span>Paper</span></div>
+        <div class="docs"><a href="papers/macroeconomics-2000-2010.pdf" rel="noopener">Read the paper</a></div>
       </article>
       <article class="item">
-        <h3>Tesla (2024): A Microeconomic Analysis</h3>
-        <span class="meta">Microeconomics Honors</span>
-        <p>An examination of how Tesla operates in the electric vehicle market and how internal and external forces shape its pricing, production and consumer behavior.</p>
+        <h3>Tesla Motors (2024): A Microeconomic Analysis</h3>
+        <span class="meta">Microeconomics Honors · Summer 2024</span>
+        <p>An analysis of Tesla in the electric vehicle market using supply and demand, price elasticity, production costs and barriers to entry, ending with a recommendation on Full Self-Driving.</p>
         <div class="tags"><span>Economics</span><span>Electric vehicles</span><span>Paper</span></div>
-        <div class="docs"><a href="https://cloudm14.github.io/research/paper.tesla/tesla.paper.pdf" rel="noopener">Read the paper</a></div>
+        <div class="docs"><a href="papers/tesla-2024.pdf" rel="noopener">Read the paper</a></div>
       </article>
     </section>
     
@@ -172,6 +179,49 @@ mark{background:linear-gradient(transparent 88%,var(--mark) 88%);color:var(--acc
         <a href="Nacox_Uni-Resume.pdf" rel="noopener"><img src="images/resume.png" alt="Noah Cox’s resume: education at USC and BHCC, engineering experience, leadership, skills and awards" width="1105" height="1430" loading="lazy"></a>
       </figure>
       <a class="btn" href="Nacox_Uni-Resume.pdf" rel="noopener">Download resume (PDF)</a>
+    </section>
+
+  <section id="awards">
+      <h2>Awards &amp; scholarships</h2>
+      <div class="award-grid">
+      <article class="item"><h3>Dean’s List</h3><span class="meta">Spring 2026 – Present · USC</span><p>B.S. in Physics and Computer Science.</p></article>
+      <article class="item"><h3>Yazdani Scholarship</h3><span class="meta">Fall 2025 – Present · USC</span></article>
+      <article class="item"><h3>Full-tuition USC Grant</h3><span class="meta">USC</span></article>
+      <article class="item"><h3>BHCC President’s Leadership Award</h3><span class="meta">May 2025</span><p>Recognized for demonstrated leadership and service beyond academic requirements.</p></article>
+      <article class="item"><h3>Highest Honors, A.S. in Computer Science</h3><span class="meta">Bunker Hill Community College · May 2025</span><p>Graduated with highest honors.</p></article>
+      <article class="item"><h3>Massachusetts All-Academic Team</h3><span class="meta">2025</span><p>Named to the 2025 PTK All-State Academic Team by the Massachusetts Association of Community Colleges.</p></article>
+      <article class="item"><h3>NASA MINDS 2025: top 15 of 50 teams</h3><span class="meta">Apr 2025</span><p>Project lead for team SolarFold.</p></article>
+      <article class="item"><h3>Coca-Cola Academic Team Scholarship</h3><span class="meta">Mar 2025</span><p>Selected for academic excellence, intellectual rigor, leadership, and community service.</p></article>
+      <article class="item"><h3>Merit List</h3><span class="meta">Bunker Hill Community College · 2023 – 2024</span><p>Multiple semesters.</p></article>
+      </div>
+    </section>
+
+    <section id="volunteer">
+      <h2>Volunteer</h2>
+      <article class="item">
+        <h3>Volunteer Tutor, School on Wheels</h3>
+        <span class="meta">Sep – Dec 2026 · Skid Row learning center, Los Angeles</span>
+        <p>Completed an 8-week tutoring program with 3rd and 4th graders. Each week I spent two hours tutoring 3–4 students in math and English.</p>
+        <div class="tags"><span>Tutoring</span><span>Math</span><span>English</span><span>Education</span></div>
+      </article>
+      <h3 class="sub">Student leadership and service</h3>
+      <article class="item"><h3>President, Phi Theta Kappa Honor Society</h3><span class="meta">Bunker Hill Community College · Jan – May 2025</span><p>Produced a 30-minute student-life film over two semesters with a seven-person team, featuring four student stories.</p></article>
+      <article class="item"><h3>Vice President of Technology, Student Government Association</h3><span class="meta">Bunker Hill Community College · Jan – May 2025</span><p>Managed technology and data needs for weekly meetings and provided student-facing technology support.</p></article>
+      <article class="item"><h3>Treasurer, Code Breakers Club</h3><span class="meta">Bunker Hill Community College · Jan – May 2025</span><p>Managed the budget and coordinated with student government for events such as the hackathon. Helped students with code syntax and IDE usage.</p></article>
+    </section>
+
+    <section id="transcripts">
+      <h2>Transcripts</h2>
+      <article class="item">
+        <h3>Bunker Hill Community College</h3>
+        <span class="meta">A.S. in Computer Science, Highest Honors · May 2025 · Unofficial transcript</span>
+        <div class="docs"><a href="transcripts/bhcc-transcript.pdf" rel="noopener">View transcript (PDF)</a></div>
+      </article>
+      <article class="item">
+        <h3>Rabun Gap-Nacoochee School</h3>
+        <span class="meta">High school · 2016 – 2021 · Official transcript dated May 18, 2021</span>
+        <div class="docs"><a href="transcripts/rabun-gap-transcript.pdf" rel="noopener">View transcript (PDF)</a></div>
+      </article>
     </section>
 
   <section id="blog">
