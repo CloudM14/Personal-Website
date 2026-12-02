@@ -68,6 +68,10 @@ mark{background:linear-gradient(transparent 88%,var(--mark) 88%);color:var(--acc
 .award-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
 .award-grid .item{margin:0}
 .sub{font:700 1.1rem var(--sans);color:var(--muted);margin:2rem 0 1rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin:0}
+.facts div{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);padding:1rem 1.25rem}
+.facts dt{font:500 .85rem var(--sans);color:var(--muted)}
+.facts dd{margin:.25rem 0 0;font:700 1.2rem/1.3 var(--sans)}
 @media (max-width:800px){
   .wrap{grid-template-columns:1fr;gap:2rem;padding-top:1.5rem}
   aside{position:static}
@@ -116,6 +120,16 @@ mark{background:linear-gradient(transparent 88%,var(--mark) 88%);color:var(--acc
         </div>
         <figcaption>Me and Lady, out in Livermore, CA.</figcaption>
       </figure>
+    </section>
+
+<section id="usc">
+      <h2>Student at USC</h2>
+      <dl class="facts">
+        <div><dt>School</dt><dd>Dornsife and Viterbi</dd></div>
+        <div><dt>Major</dt><dd>Physics &amp; Computer Science</dd></div>
+        <div><dt>Grade</dt><dd>Senior</dd></div>
+        <div><dt>GPA</dt><dd>3.5</dd></div>
+      </dl>
     </section>
 
 <section id="rd">
